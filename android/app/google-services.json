@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "266779495867",
+    "project_id": "validacao-identidade",
+    "storage_bucket": "validacao-identidade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266779495867:android:2b98e823c95f413dd1c89e",
+        "android_client_info": {
+          "package_name": "com.loren.validacaoidentidade"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDshAB2p2eCCD6FPCvFySp-KzsWYDEu9hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
